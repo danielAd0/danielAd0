@@ -1,7 +1,7 @@
 ## Hi there, I'm Dan 👋
 
 🚀 Java Developer | 🎓 CS Diploma Student  
-📦 Currently working on: Mafori FC Website
+📦 Currently working on: Credit advisory app
 💡 Interests: Software Development
 
 ---
