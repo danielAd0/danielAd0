@@ -7,5 +7,5 @@
 ---
 
 🛠️ **Tech Stack**
-Java | Python | SQL | Swing | NetBeans | MySQL | React | Spring Boot 
+Java | Python | SQL | MySQL | React | Spring Boot 
 
