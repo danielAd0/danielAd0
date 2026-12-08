@@ -9,3 +9,7 @@
 🛠️ **Tech Stack**
 Java | Python | SQL | MySQL | React | Spring Boot 
 
+
+---
+
+🌐 Portfolio: https://ntiyiso-portfolio.vercel.app
